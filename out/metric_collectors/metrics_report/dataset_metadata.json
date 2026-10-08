@@ -361,7 +361,63 @@
     "sub_sampling": 50000,
     "transformation_cofactor": 150
   },
-  "dataset_name-15723074_dataset-revision-67990f383ac8f169c9a00148febba1ed357e18e8_name-data_import.data_raw_potential-batches-1_seed-42": {
+  "dataset_name-FR-FCM-Z7CH-C57BL6_dataset-revision-4bf02d6adbe55785ca855b57274aa37b8dc843ae_name-data_import.data_raw_potential-batches-1_seed-42_transformation-cofactor-150": {
+    "cells_per_sample": [
+      214345,
+      131871,
+      222278,
+      215391,
+      220526,
+      142460,
+      325127,
+      343425,
+      151910,
+      146089
+    ],
+    "dataset_name": "FR-FCM-Z7CH-C57BL6",
+    "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
+    "expected_abbreviation": "MurineSplenocytesC57BL6_fcm",
+    "expected_abbreviations": [
+      "MurineSplenocytesC57BL6_fcm"
+    ],
+    "n_variables": 15,
+    "platform": "fcm",
+    "platforms": [
+      "fcm"
+    ],
+    "population_count": 4,
+    "potential_batches": 1,
+    "sample_count": 10,
+    "sample_names": [
+      "E02_C57_M1_BFA_TS_WLSM_annotated.csv",
+      "E03_C57_M2_BFA_TS_WLSM_annotated.csv",
+      "E04_C57_M3_BFA_TS_WLSM_annotated.csv",
+      "E05_C57_M4_BFA_TS_WLSM_annotated.csv",
+      "E06_C57_M5_BFA_TS_WLSM_annotated.csv",
+      "F02_C57_M1_Stim_TS_WLSM_annotated.csv",
+      "F03_C57_M2_Stim_TS_WLSM_annotated.csv",
+      "F04_C57_M3_Stim_TS_WLSM_annotated.csv",
+      "F05_C57_M4_Stim_TS_WLSM_annotated.csv",
+      "F06_C57_M5_Stim_TS_WLSM_annotated.csv"
+    ],
+    "shortnames": [
+      "MurineSplenocytesC57BL6_fcm"
+    ],
+    "source_manifest": {
+      "dataset": "FR-FCM-Z7CH-C57BL6",
+      "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
+      "generator": "https://github.com/kaae-2/ob-flow-datasets/blob/4bf02d6adbe55785ca855b57274aa37b8dc843ae/scripts/prepared_data_manifest.py",
+      "identity": {
+        "algorithm": "sha256",
+        "scope": "dataset-prepared-tree-path-size-git-blob-sha",
+        "value": "26f0231f33e95683884722e054a41652788a86c438a96ea1695f8d5c0c677832"
+      },
+      "schema_version": "1.0.0"
+    },
+    "sub_sampling": 0,
+    "transformation_cofactor": 150
+  },
+  "dataset_name-15723074_dataset-revision-4bf02d6adbe55785ca855b57274aa37b8dc843ae_name-data_import.data_raw_potential-batches-1_seed-42_transformation-cofactor-150": {
     "cells_per_sample": [
       117428,
       138494,
@@ -372,21 +428,11 @@
       164809
     ],
     "dataset_name": "15723074",
-    "dataset_revision": "67990f383ac8f169c9a00148febba1ed357e18e8",
+    "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
     "expected_abbreviation": "SpectralFlowHealthyAdults_fcm",
     "expected_abbreviations": [
       "SpectralFlowHealthyAdults_fcm"
     ],
-    "feature_cofactors": {
-      "CCR7": 6000,
-      "CD14": 10000,
-      "CD19": 1000,
-      "CD3": 3000,
-      "CD4": 5000,
-      "CD45RA": 4000,
-      "CD56": 2000,
-      "CD8": 3000
-    },
     "n_variables": 8,
     "platform": "fcm",
     "platforms": [
@@ -404,32 +450,22 @@
       "donor6_annotated.csv",
       "donor7_annotated.csv"
     ],
-    "selected_features": [
-      "CD14",
-      "CD19",
-      "CD3",
-      "CD56",
-      "CD45RA",
-      "CD8",
-      "CD4",
-      "CCR7"
-    ],
     "shortnames": [
       "SpectralFlowHealthyAdults_fcm"
     ],
     "source_manifest": {
       "dataset": "15723074",
-      "dataset_revision": "67990f383ac8f169c9a00148febba1ed357e18e8",
-      "generator": "https://github.com/kaae-2/ob-flow-datasets/blob/67990f383ac8f169c9a00148febba1ed357e18e8/scripts/prepared_data_manifest.py",
+      "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
+      "generator": "https://github.com/kaae-2/ob-flow-datasets/blob/4bf02d6adbe55785ca855b57274aa37b8dc843ae/scripts/prepared_data_manifest.py",
       "identity": {
         "algorithm": "sha256",
         "scope": "dataset-prepared-tree-path-size-git-blob-sha",
-        "value": "99bc8387d9a0a8b6ca8084a1b730e8f1830f31c07e4197215ed36171b2b16d43"
+        "value": "d81b5ef96f68d3a43a280c3e7f561ba7f09b81a705752bc0ec099819e4982dfe"
       },
       "schema_version": "1.0.0"
     },
     "sub_sampling": 0,
-    "transformation_cofactor": {}
+    "transformation_cofactor": 150
   },
   "dataset_name-BodenmillerXL_dataset-revision-67990f383ac8f169c9a00148febba1ed357e18e8_name-data_import.data_raw_potential-batches-1_seed-42_transformation-cofactor-5": {
     "cells_per_sample": [
@@ -1105,6 +1141,62 @@
         "algorithm": "sha256",
         "scope": "dataset-prepared-tree-path-size-git-blob-sha",
         "value": "fbb49f488b76529adcd7e5a3478ee340f15578bd5f762c1438b41bb06bdd2023"
+      },
+      "schema_version": "1.0.0"
+    },
+    "sub_sampling": 0,
+    "transformation_cofactor": 150
+  },
+  "dataset_name-FR-FCM-Z7CH-BALBc_dataset-revision-4bf02d6adbe55785ca855b57274aa37b8dc843ae_name-data_import.data_raw_potential-batches-1_seed-42_transformation-cofactor-150": {
+    "cells_per_sample": [
+      195931,
+      185077,
+      166662,
+      190149,
+      185368,
+      139973,
+      131330,
+      126200,
+      137934,
+      135805
+    ],
+    "dataset_name": "FR-FCM-Z7CH-BALBc",
+    "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
+    "expected_abbreviation": "MurineSplenocytesBALBc_fcm",
+    "expected_abbreviations": [
+      "MurineSplenocytesBALBc_fcm"
+    ],
+    "n_variables": 15,
+    "platform": "fcm",
+    "platforms": [
+      "fcm"
+    ],
+    "population_count": 4,
+    "potential_batches": 1,
+    "sample_count": 10,
+    "sample_names": [
+      "E07_BALB_M1_BFA_TS_WLSM_annotated.csv",
+      "E08_BALB_M2_BFA_TS_WLSM_annotated.csv",
+      "E09_BALB_M3_BFA_TS_WLSM_annotated.csv",
+      "E10_BALB_M4_BFA_TS_WLSM_annotated.csv",
+      "E11_BALB_M5_BFA_TS_WLSM_annotated.csv",
+      "F07_BALB_M1_Stim_TS_WLSM_annotated.csv",
+      "F08_BALB_M2_Stim_TS_WLSM_annotated.csv",
+      "F09_BALB_M3_Stim_TS_WLSM_annotated.csv",
+      "F10_BALB_M4_Stim_TS_WLSM_annotated.csv",
+      "F11_BALB_M5_Stim_TS_WLSM_annotated.csv"
+    ],
+    "shortnames": [
+      "MurineSplenocytesBALBc_fcm"
+    ],
+    "source_manifest": {
+      "dataset": "FR-FCM-Z7CH-BALBc",
+      "dataset_revision": "4bf02d6adbe55785ca855b57274aa37b8dc843ae",
+      "generator": "https://github.com/kaae-2/ob-flow-datasets/blob/4bf02d6adbe55785ca855b57274aa37b8dc843ae/scripts/prepared_data_manifest.py",
+      "identity": {
+        "algorithm": "sha256",
+        "scope": "dataset-prepared-tree-path-size-git-blob-sha",
+        "value": "6de82ce3953ad2c3c1bdd64555e3bc8b53d5b6f138aaebb4aafb9703c03778ec"
       },
       "schema_version": "1.0.0"
     },
